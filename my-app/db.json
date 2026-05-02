@@ -1,0 +1,109 @@
+{
+  "products": [
+    {
+      "id": "SUPP001",
+      "name": "Puritan's Pride Vitamin D3 1000 IU Softgels",
+      "brand": "Puritan's Pride",
+      "description": "Vitamin D3 supplement supporting bone strength, calcium absorption, and immune health.",
+      "price": "7.99",
+      "category": "Vitamin D",
+      "image": "https://www.puritanspride.com.eg/product/larg/product_1730282191.jpeg"
+    },
+    {
+      "id": "SUPP002",
+      "name": "Puritan's Pride Vitamin D3 5000 IU Softgels",
+      "brand": "Puritan's Pride",
+      "description": "High-potency vitamin D3 for immune support and bone health.",
+      "price": "9.99",
+      "category": "Vitamin D",
+      "image": "https://th.bing.com/th/id/OIP.NQsiwdylcJ4eSKH782uApgHaHa?w=187&h=187&c=7&r=0&o=7&pid=1.7&rm=3"
+    },
+    {
+      "id": "SUPP003",
+      "name": "Puritan's Pride Omega-3 Fish Oil 1000 mg",
+      "brand": "Puritan's Pride",
+      "description": "Omega-3 fatty acids EPA and DHA supporting heart and brain health.",
+      "price": "10.99",
+      "category": "Omega-3",
+      "image": "https://th.bing.com/th/id/OIP.7rHKo5HFX24S82_sl1TznAHaHa?w=202&h=202&c=7&r=0&o=7&pid=1.7&rm=3"
+    },
+    {
+      "id": "SUPP004",
+      "name": "Puritan's Pride Vitamin C 500 mg Tablets",
+      "brand": "Puritan's Pride",
+      "description": "Antioxidant vitamin C supporting immune health and skin protection.",
+      "price": "8.49",
+      "category": "Vitamin C",
+      "image": "https://th.bing.com/th/id/OIP.0UOCLV1kSbPDBJ4oKr7EgQHaHa?w=202&h=202&c=7&r=0&o=7&pid=1.7&rm=3"
+    },
+    {
+      "id": "SUPP005",
+      "name": "Puritan's Pride Calcium 600 mg with Vitamin D",
+      "brand": "Puritan's Pride",
+      "description": "Calcium and vitamin D formula for strong bones and teeth.",
+      "price": "9.49",
+      "category": "Calcium",
+      "image": "https://th.bing.com/th/id/OIP.uh5SAygE1Y0FhUoH2fkErAHaHa?w=202&h=202&c=7&r=0&o=7&pid=1.7&rm=3"
+    },
+    {
+      "id": "SUPP006",
+      "name": "Puritan's Pride Magnesium 250 mg Tablets",
+      "brand": "Puritan's Pride",
+      "description": "Supports muscle function, nerve health, and energy production.",
+      "price": "7.99",
+      "category": "Mineral",
+      "image": "https://th.bing.com/th/id/OIP.0mh970JMJRP2m9NobqEKQAHaHa?w=183&h=183&c=7&r=0&o=7&pid=1.7&rm=3"
+    },
+    {
+      "id": "SUPP007",
+      "name": "Puritan's Pride Zinc 50 mg Tablets",
+      "brand": "Puritan's Pride",
+      "description": "Zinc supplement for immune function and metabolism.",
+      "price": "7.49",
+      "category": "Mineral",
+      "image": "https://th.bing.com/th/id/OIP.BxqZq1LTR_NEr0VlGkKZ8AHaHa?w=205&h=205&c=7&r=0&o=7&pid=1.7&rm=3"
+    },
+    {
+      "id": "SUPP008",
+      "name": "Puritan's Pride Vitamin E 400 IU Softgels",
+      "brand": "Puritan's Pride",
+      "description": "Vitamin E antioxidant supporting skin and immune health.",
+      "price": "10.49",
+      "category": "Vitamin E",
+      "image": "https://th.bing.com/th/id/OIP.lNO62KbeZyzaQeUMZ9trjAHaHa?w=179&h=180&c=7&r=0&o=7&pid=1.7&rm=3"
+    },
+    {
+      "id": "SUPP009",
+      "name": "Puritan's Pride CoQ10 100 mg Softgels",
+      "brand": "Puritan's Pride",
+      "description": "Coenzyme Q10 supporting heart health and cellular energy.",
+      "price": "14.99",
+      "category": "CoQ10",
+      "image": "https://th.bing.com/th/id/OIP.SIrfVl39Mzx1wBGNepDn7QHaHa?w=216&h=216&c=7&r=0&o=7&pid=1.7&rm=3"
+    },
+    {
+      "id": "SUPP010",
+      "name": "Puritan's Pride Biotin 10000 mcg Softgels",
+      "brand": "Puritan's Pride",
+      "description": "Biotin supplement supporting hair, skin, and nail health.",
+      "price": "12.99",
+      "category": "Beauty Supplement",
+      "image": "https://th.bing.com/th/id/OIP.o0jTOJ3qP74vNvx5pYW-CgHaHa?w=191&h=191&c=7&r=0&o=7&pid=1.7&rm=3"
+    }
+  ],
+  "users": [
+    {
+      "id": "1",
+      "email": "admin@2m.com",
+      "password": "123",
+      "role": "admin"
+    },
+    {
+      "id": "2",
+      "email": "user@test.com",
+      "password": "123",
+      "role": "user"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
